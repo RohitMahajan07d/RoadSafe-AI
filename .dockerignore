@@ -1,0 +1,10 @@
+.git/
+node_modules/
+__pycache__/
+*.pyc
+data/
+models/
+results/
+frontend/node_modules/
+US_Accidents_March23.csv
+*.csv

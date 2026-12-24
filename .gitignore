@@ -1,0 +1,53 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+.Python
+.env
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test & build artifacts
+.pytest_cache/
+dist/
+**/dist/
+node_modules/
+**/node_modules/
+test-results/
+**/test-results/
+playwright-report/
+**/playwright-report/
+archive/
+
+# Large files to ignore
+US_Accidents_March23.csv
+data/us_accidents_sample.csv
+data/us_accidents_clean.csv
+data/us_accidents_features.csv
+*.zip
+*.log
+
+# Allow important files explicitly (not strictly needed since they aren't ignored, but good practice)
+!models/*.joblib
+!data/accident_hotspots.geojson
+!Accdataset_hk_PS_BAEL_Combined.csv
+
+
+# Additional large datasets and generated outputs
+data/us_accidents_features.csv
+data/rejected/
+data/morth/
+results/
+scratch/

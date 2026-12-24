@@ -1,0 +1,2079 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "provenance": "Maharashtra Highway Police RTI Response (2023-2025)",
+    "total_sites": 47,
+    "evaluation_engine": "Exact Multinomial Trend Test (Benjamini-Hochberg FDR q=0.10)",
+    "provisional_warning": "Counts only; no traffic exposure denominators; regression to the mean present."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.78371125634031,
+          20.964313753241058
+        ]
+      },
+      "properties": {
+        "sno": 1,
+        "site_id": 1,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "WEST DEOPUR",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 6,
+        "total_accidents_3yr": 13,
+        "fatalities_2023": 3,
+        "fatalities_2024": 1,
+        "fatalities_2025": 2,
+        "fatalities_total": 6,
+        "fatalities_poisson_ci_95": [
+          2.202,
+          13.059
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.806584362139918,
+        "accidents_2023": 6,
+        "accidents_2024": 1,
+        "accidents_2025": 6,
+        "accidents_total": 13,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.9999999999999969,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8473382682586,
+          21.273090275325085
+        ]
+      },
+      "properties": {
+        "sno": 2,
+        "site_id": 2,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "Shirpur, Nardana",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 9,
+        "total_accidents_3yr": 11,
+        "fatalities_2023": 4,
+        "fatalities_2024": 4,
+        "fatalities_2025": 1,
+        "fatalities_total": 9,
+        "fatalities_poisson_ci_95": [
+          4.115,
+          17.085
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.31102982268962964,
+        "accidents_2023": 4,
+        "accidents_2024": 5,
+        "accidents_2025": 2,
+        "accidents_total": 11,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.5834589352345783,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.75182302665729,
+          19.07777901130205
+        ]
+      },
+      "properties": {
+        "sno": 3,
+        "site_id": 3,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "BEED RURAL",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 6,
+        "total_accidents_3yr": 10,
+        "fatalities_2023": 2,
+        "fatalities_2024": 1,
+        "fatalities_2025": 3,
+        "fatalities_total": 6,
+        "fatalities_poisson_ci_95": [
+          2.202,
+          13.059
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.806584362139918,
+        "accidents_2023": 2,
+        "accidents_2024": 2,
+        "accidents_2025": 6,
+        "accidents_total": 10,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.1758878219783565,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.05027553681735,
+          21.54151822717527
+        ]
+      },
+      "properties": {
+        "sno": 4,
+        "site_id": 4,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "SHIRPUR TALUKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 9,
+        "total_accidents_3yr": 9,
+        "fatalities_2023": 1,
+        "fatalities_2024": 7,
+        "fatalities_2025": 1,
+        "fatalities_total": 9,
+        "fatalities_poisson_ci_95": [
+          4.115,
+          17.085
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.9999999999999971,
+        "accidents_2023": 1,
+        "accidents_2024": 6,
+        "accidents_2025": 2,
+        "accidents_total": 9,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.8405222781080096,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7413590121099,
+          18.87355615192265
+        ]
+      },
+      "properties": {
+        "sno": 5,
+        "site_id": 5,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "BEED RURAL",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 8,
+        "total_accidents_3yr": 9,
+        "fatalities_2023": 5,
+        "fatalities_2024": 1,
+        "fatalities_2025": 2,
+        "fatalities_total": 8,
+        "fatalities_poisson_ci_95": [
+          3.454,
+          15.763
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.28257887517146724,
+        "accidents_2023": 5,
+        "accidents_2024": 1,
+        "accidents_2025": 3,
+        "accidents_total": 9,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.5451404765533692,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.2424815040065,
+          19.86831196367412
+        ]
+      },
+      "properties": {
+        "sno": 6,
+        "site_id": 6,
+        "state": "Maharashtra",
+        "district": "CHHATRAPATI SAMBHAJINAGAR CITY",
+        "police_station": "M.I.D.C WALUNJ",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 7,
+        "total_accidents_3yr": 9,
+        "fatalities_2023": 2,
+        "fatalities_2024": 4,
+        "fatalities_2025": 1,
+        "fatalities_total": 7,
+        "fatalities_poisson_ci_95": [
+          2.814,
+          14.423
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.8203017832647465,
+        "accidents_2023": 2,
+        "accidents_2024": 4,
+        "accidents_2025": 3,
+        "accidents_total": 9,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.8405222781080096,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.2238779884361,
+          19.875380635969567
+        ]
+      },
+      "properties": {
+        "sno": 7,
+        "site_id": 7,
+        "state": "Maharashtra",
+        "district": "CHHATRAPATI SAMBHAJINAGAR CITY",
+        "police_station": "M.I.D.C WALUNJ",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 7,
+        "total_accidents_3yr": 9,
+        "fatalities_2023": 6,
+        "fatalities_2024": 0,
+        "fatalities_2025": 1,
+        "fatalities_total": 7,
+        "fatalities_poisson_ci_95": [
+          2.814,
+          14.423
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.032921810699588425,
+        "accidents_2023": 5,
+        "accidents_2024": 1,
+        "accidents_2025": 3,
+        "accidents_total": 9,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.5451404765533692,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.05243879097902,
+          21.55031812455084
+        ]
+      },
+      "properties": {
+        "sno": 8,
+        "site_id": 8,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "SHIRPUR TALUKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 6,
+        "total_accidents_3yr": 9,
+        "fatalities_2023": 2,
+        "fatalities_2024": 3,
+        "fatalities_2025": 1,
+        "fatalities_total": 6,
+        "fatalities_poisson_ci_95": [
+          2.202,
+          13.059
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.806584362139918,
+        "accidents_2023": 3,
+        "accidents_2024": 5,
+        "accidents_2025": 1,
+        "accidents_total": 9,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.5451404765533692,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7281718416914,
+          18.84012997283404
+        ]
+      },
+      "properties": {
+        "sno": 9,
+        "site_id": 9,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "NEKNOOR",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 7,
+        "total_accidents_3yr": 8,
+        "fatalities_2023": 1,
+        "fatalities_2024": 0,
+        "fatalities_2025": 6,
+        "fatalities_total": 7,
+        "fatalities_poisson_ci_95": [
+          2.814,
+          14.423
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.032921810699588425,
+        "accidents_2023": 2,
+        "accidents_2024": 0,
+        "accidents_2025": 6,
+        "accidents_total": 8,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.12894375857338788,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "Too few events",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.85057879452418,
+          21.28666133089474
+        ]
+      },
+      "properties": {
+        "sno": 10,
+        "site_id": 10,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "Shirpur",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 6,
+        "total_accidents_3yr": 8,
+        "fatalities_2023": 2,
+        "fatalities_2024": 3,
+        "fatalities_2025": 1,
+        "fatalities_total": 6,
+        "fatalities_poisson_ci_95": [
+          2.202,
+          13.059
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.806584362139918,
+        "accidents_2023": 3,
+        "accidents_2024": 4,
+        "accidents_2025": 1,
+        "accidents_total": 8,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.5215668343240354,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.78488116544825,
+          20.867125368789505
+        ]
+      },
+      "properties": {
+        "sno": 11,
+        "site_id": 11,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "MOHADI",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 8,
+        "fatalities_2023": 1,
+        "fatalities_2024": 2,
+        "fatalities_2025": 2,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7901234567901239,
+        "accidents_2023": 2,
+        "accidents_2024": 3,
+        "accidents_2025": 3,
+        "accidents_total": 8,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.8312757201646075,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7439087525309,
+          19.10433484432134
+        ]
+      },
+      "properties": {
+        "sno": 12,
+        "site_id": 12,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "BEED RURAL",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 4,
+        "total_accidents_3yr": 8,
+        "fatalities_2023": 2,
+        "fatalities_2024": 1,
+        "fatalities_2025": 1,
+        "fatalities_total": 4,
+        "fatalities_poisson_ci_95": [
+          1.09,
+          10.242
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7654320987654315,
+        "accidents_2023": 3,
+        "accidents_2024": 2,
+        "accidents_2025": 3,
+        "accidents_total": 8,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.9999999999999984,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.74182738358394,
+          18.89655856444559
+        ]
+      },
+      "properties": {
+        "sno": 13,
+        "site_id": 13,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "BEED RURAL",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 6,
+        "total_accidents_3yr": 7,
+        "fatalities_2023": 4,
+        "fatalities_2024": 1,
+        "fatalities_2025": 1,
+        "fatalities_total": 6,
+        "fatalities_poisson_ci_95": [
+          2.202,
+          13.059
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.2139917695473253,
+        "accidents_2023": 4,
+        "accidents_2024": 1,
+        "accidents_2025": 2,
+        "accidents_total": 7,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4938271604938271,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.79783767150572,
+          21.132482850059187
+        ]
+      },
+      "properties": {
+        "sno": 14,
+        "site_id": 14,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "Nardana, Shindkheda",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 6,
+        "total_accidents_3yr": 7,
+        "fatalities_2023": 0,
+        "fatalities_2024": 5,
+        "fatalities_2025": 1,
+        "fatalities_total": 6,
+        "fatalities_poisson_ci_95": [
+          2.202,
+          13.059
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.806584362139918,
+        "accidents_2023": 0,
+        "accidents_2024": 6,
+        "accidents_2025": 1,
+        "accidents_total": 7,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.8203017832647465,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8005666982641,
+          20.90866661013553
+        ]
+      },
+      "properties": {
+        "sno": 15,
+        "site_id": 15,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "AZAD NAGAR",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 6,
+        "total_accidents_3yr": 7,
+        "fatalities_2023": 2,
+        "fatalities_2024": 4,
+        "fatalities_2025": 0,
+        "fatalities_total": 6,
+        "fatalities_poisson_ci_95": [
+          2.202,
+          13.059
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.4609053497942391,
+        "accidents_2023": 2,
+        "accidents_2024": 4,
+        "accidents_2025": 1,
+        "accidents_total": 7,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.8203017832647465,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.81247452670382,
+          21.15689600352599
+        ]
+      },
+      "properties": {
+        "sno": 16,
+        "site_id": 16,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "Nardana",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 4,
+        "total_accidents_3yr": 7,
+        "fatalities_2023": 1,
+        "fatalities_2024": 3,
+        "fatalities_2025": 0,
+        "fatalities_total": 4,
+        "fatalities_poisson_ci_95": [
+          1.09,
+          10.242
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7654320987654315,
+        "accidents_2023": 2,
+        "accidents_2024": 5,
+        "accidents_2025": 0,
+        "accidents_total": 7,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4938271604938271,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.93087836084538,
+          17.731592282323927
+        ]
+      },
+      "properties": {
+        "sno": 17,
+        "site_id": 17,
+        "state": "Maharashtra",
+        "district": "SOLAPUR RURAL",
+        "police_station": "SOLAPUR TALUKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 3,
+        "total_accidents_3yr": 7,
+        "fatalities_2023": 1,
+        "fatalities_2024": 0,
+        "fatalities_2025": 2,
+        "fatalities_total": 3,
+        "fatalities_poisson_ci_95": [
+          0.619,
+          8.767
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7407407407407409,
+        "accidents_2023": 1,
+        "accidents_2024": 3,
+        "accidents_2025": 3,
+        "accidents_total": 7,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4938271604938271,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.7838117485225,
+          21.01328908870675
+        ]
+      },
+      "properties": {
+        "sno": 18,
+        "site_id": 18,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "SONGIR",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 1,
+        "total_accidents_3yr": 7,
+        "fatalities_2023": 1,
+        "fatalities_2024": 0,
+        "fatalities_2025": 0,
+        "fatalities_total": 1,
+        "fatalities_poisson_ci_95": [
+          0.025,
+          5.572
+        ],
+        "fatalities_trend_label": "Too few events",
+        "fatalities_p_value": null,
+        "accidents_2023": 3,
+        "accidents_2024": 4,
+        "accidents_2025": 0,
+        "accidents_total": 7,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.2505715592135345,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "Too few events",
+        "trend_classification": "Too few events",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.82157395424915,
+          21.17668751792108
+        ]
+      },
+      "properties": {
+        "sno": 19,
+        "site_id": 19,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "Nardana",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 7,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 3,
+        "fatalities_2024": 2,
+        "fatalities_2025": 2,
+        "fatalities_total": 7,
+        "fatalities_poisson_ci_95": [
+          2.814,
+          14.423
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.8203017832647465,
+        "accidents_2023": 2,
+        "accidents_2024": 2,
+        "accidents_2025": 2,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 1.0,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": true,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": true,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.84135016802729,
+          21.247399269356524
+        ]
+      },
+      "properties": {
+        "sno": 20,
+        "site_id": 20,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "Nardana",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 2,
+        "fatalities_2024": 2,
+        "fatalities_2025": 1,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7901234567901239,
+        "accidents_2023": 3,
+        "accidents_2024": 2,
+        "accidents_2025": 1,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4609053497942391,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9145183301848,
+          17.70389472084201
+        ]
+      },
+      "properties": {
+        "sno": 21,
+        "site_id": 21,
+        "state": "Maharashtra",
+        "district": "SOLAPUR CITY",
+        "police_station": "Jodbhavipeth",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 2,
+        "fatalities_2024": 1,
+        "fatalities_2025": 2,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 1.0,
+        "accidents_2023": 1,
+        "accidents_2024": 1,
+        "accidents_2025": 4,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.2139917695473253,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "Too few events",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.779906806891,
+          20.95504111424733
+        ]
+      },
+      "properties": {
+        "sno": 22,
+        "site_id": 22,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "WEST DEOPUR",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 4,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 0,
+        "fatalities_2024": 4,
+        "fatalities_2025": 0,
+        "fatalities_total": 4,
+        "fatalities_poisson_ci_95": [
+          1.09,
+          10.242
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.9999999999999993,
+        "accidents_2023": 2,
+        "accidents_2024": 2,
+        "accidents_2025": 2,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 1.0,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.84439744628946,
+          21.25879207486634
+        ]
+      },
+      "properties": {
+        "sno": 23,
+        "site_id": 23,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "Nardana",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 4,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 1,
+        "fatalities_2024": 1,
+        "fatalities_2025": 2,
+        "fatalities_total": 4,
+        "fatalities_poisson_ci_95": [
+          1.09,
+          10.242
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7654320987654315,
+        "accidents_2023": 1,
+        "accidents_2024": 1,
+        "accidents_2025": 4,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.2139917695473253,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "Too few events",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.89617744106316,
+          21.32812454825431
+        ]
+      },
+      "properties": {
+        "sno": 24,
+        "site_id": 24,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "Shirpur, THALNER",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 4,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 0,
+        "fatalities_2024": 1,
+        "fatalities_2025": 3,
+        "fatalities_total": 4,
+        "fatalities_poisson_ci_95": [
+          1.09,
+          10.242
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.12345679012345667,
+        "accidents_2023": 0,
+        "accidents_2024": 1,
+        "accidents_2025": 5,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.019204389574759936,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "Too few events",
+        "descriptive_pattern": "Monotonically Increasing",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.00176601754481,
+          21.4814145642546
+        ]
+      },
+      "properties": {
+        "sno": 25,
+        "site_id": 25,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "SHIRPUR TALUKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 4,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 2,
+        "fatalities_2024": 1,
+        "fatalities_2025": 1,
+        "fatalities_total": 4,
+        "fatalities_poisson_ci_95": [
+          1.09,
+          10.242
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7654320987654315,
+        "accidents_2023": 3,
+        "accidents_2024": 2,
+        "accidents_2025": 1,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4609053497942391,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.91726890566669,
+          17.714338356246586
+        ]
+      },
+      "properties": {
+        "sno": 26,
+        "site_id": 26,
+        "state": "Maharashtra",
+        "district": "SOLAPUR RURAL, SOLAPUR CITY",
+        "police_station": "SOLAPUR TALUKA, Jodbhavipeth",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 3,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 1,
+        "fatalities_2024": 1,
+        "fatalities_2025": 1,
+        "fatalities_total": 3,
+        "fatalities_poisson_ci_95": [
+          0.619,
+          8.767
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 1.0,
+        "accidents_2023": 1,
+        "accidents_2024": 3,
+        "accidents_2025": 2,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.806584362139918,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Flat",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.70691393430928,
+          18.756966448256613
+        ]
+      },
+      "properties": {
+        "sno": 27,
+        "site_id": 27,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "NEKNOOR",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 2,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 1,
+        "fatalities_2024": 0,
+        "fatalities_2025": 1,
+        "fatalities_total": 2,
+        "fatalities_poisson_ci_95": [
+          0.242,
+          7.225
+        ],
+        "fatalities_trend_label": "Too few events",
+        "fatalities_p_value": null,
+        "accidents_2023": 3,
+        "accidents_2024": 1,
+        "accidents_2025": 2,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.806584362139918,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "Too few events",
+        "trend_classification": "Too few events",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.89460602305077,
+          17.616471498686092
+        ]
+      },
+      "properties": {
+        "sno": 28,
+        "site_id": 28,
+        "state": "Maharashtra",
+        "district": "SOLAPUR CITY",
+        "police_station": "VIJAPUR NAKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 2,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 1,
+        "fatalities_2024": 0,
+        "fatalities_2025": 1,
+        "fatalities_total": 2,
+        "fatalities_poisson_ci_95": [
+          0.242,
+          7.225
+        ],
+        "fatalities_trend_label": "Too few events",
+        "fatalities_p_value": null,
+        "accidents_2023": 1,
+        "accidents_2024": 3,
+        "accidents_2025": 2,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.806584362139918,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "Too few events",
+        "trend_classification": "Too few events",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4751823742271,
+          19.800469057708657
+        ]
+      },
+      "properties": {
+        "sno": 29,
+        "site_id": 29,
+        "state": "Maharashtra",
+        "district": "CHHATRAPATI SAMBHAJINAGAR RURAL",
+        "police_station": "CHIKALTHANA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 2,
+        "total_accidents_3yr": 6,
+        "fatalities_2023": 1,
+        "fatalities_2024": 0,
+        "fatalities_2025": 1,
+        "fatalities_total": 2,
+        "fatalities_poisson_ci_95": [
+          0.242,
+          7.225
+        ],
+        "fatalities_trend_label": "Too few events",
+        "fatalities_p_value": null,
+        "accidents_2023": 4,
+        "accidents_2024": 0,
+        "accidents_2025": 2,
+        "accidents_total": 6,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4609053497942391,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "Too few events",
+        "trend_classification": "Too few events",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.75274410278685,
+          19.061546214593957
+        ]
+      },
+      "properties": {
+        "sno": 30,
+        "site_id": 30,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "BEED RURAL",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 8,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 0,
+        "fatalities_2024": 2,
+        "fatalities_2025": 6,
+        "fatalities_total": 8,
+        "fatalities_poisson_ci_95": [
+          3.454,
+          15.763
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.013717421124828502,
+        "accidents_2023": 0,
+        "accidents_2024": 4,
+        "accidents_2025": 1,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.7901234567901239,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Monotonically Increasing",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.97625673832356,
+          21.41683971849372
+        ]
+      },
+      "properties": {
+        "sno": 31,
+        "site_id": 31,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "SHIRPUR TALUKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 1,
+        "fatalities_2024": 2,
+        "fatalities_2025": 2,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7901234567901239,
+        "accidents_2023": 1,
+        "accidents_2024": 2,
+        "accidents_2025": 2,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.7901234567901239,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.79709993347265,
+          20.923117954487463
+        ]
+      },
+      "properties": {
+        "sno": 32,
+        "site_id": 32,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "DEOPUR, AZAD NAGAR",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 0,
+        "fatalities_2024": 1,
+        "fatalities_2025": 4,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.049382716049382755,
+        "accidents_2023": 1,
+        "accidents_2024": 1,
+        "accidents_2025": 3,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4197530864197533,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "Too few events",
+        "descriptive_pattern": "Monotonically Increasing",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.86330208816794,
+          20.721742591217435
+        ]
+      },
+      "properties": {
+        "sno": 33,
+        "site_id": 33,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "DHULE TALUKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 2,
+        "fatalities_2024": 3,
+        "fatalities_2025": 0,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.4197530864197533,
+        "accidents_2023": 2,
+        "accidents_2024": 3,
+        "accidents_2025": 0,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4197530864197533,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.57078113839283,
+          19.71727348008826
+        ]
+      },
+      "properties": {
+        "sno": 34,
+        "site_id": 34,
+        "state": "Maharashtra",
+        "district": "CHHATRAPATI SAMBHAJINAGAR RURAL",
+        "police_station": "PACHOD",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 2,
+        "fatalities_2024": 2,
+        "fatalities_2025": 1,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7901234567901239,
+        "accidents_2023": 1,
+        "accidents_2024": 2,
+        "accidents_2025": 2,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.7901234567901239,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.71024213758365,
+          19.400152239928232
+        ]
+      },
+      "properties": {
+        "sno": 35,
+        "site_id": 35,
+        "state": "Maharashtra",
+        "district": "JALNA",
+        "police_station": "GONDI",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 0,
+        "fatalities_2024": 1,
+        "fatalities_2025": 4,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.049382716049382755,
+        "accidents_2023": 3,
+        "accidents_2024": 1,
+        "accidents_2025": 1,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4197530864197533,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Monotonically Increasing",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.76115113698656,
+          19.186640983545157
+        ]
+      },
+      "properties": {
+        "sno": 36,
+        "site_id": 36,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "GEORAI",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 0,
+        "fatalities_2024": 3,
+        "fatalities_2025": 2,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.4197530864197533,
+        "accidents_2023": 0,
+        "accidents_2024": 3,
+        "accidents_2025": 2,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4197530864197533,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7580246143845,
+          18.954767776947936
+        ]
+      },
+      "properties": {
+        "sno": 37,
+        "site_id": 37,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "BEED RURAL",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 3,
+        "fatalities_2024": 2,
+        "fatalities_2025": 0,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.17283950617283964,
+        "accidents_2023": 2,
+        "accidents_2024": 3,
+        "accidents_2025": 0,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4197530864197533,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Monotonically Decreasing",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.74213725781469,
+          18.910081817197657
+        ]
+      },
+      "properties": {
+        "sno": 38,
+        "site_id": 38,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "BEED RURAL",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 2,
+        "fatalities_2024": 1,
+        "fatalities_2025": 2,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 1.0,
+        "accidents_2023": 2,
+        "accidents_2024": 1,
+        "accidents_2025": 2,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 1.0,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6977463222035,
+          18.726837961148654
+        ]
+      },
+      "properties": {
+        "sno": 39,
+        "site_id": 39,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "NEKNOOR",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 5,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 2,
+        "fatalities_2024": 0,
+        "fatalities_2025": 3,
+        "fatalities_total": 5,
+        "fatalities_poisson_ci_95": [
+          1.623,
+          11.668
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7901234567901239,
+        "accidents_2023": 2,
+        "accidents_2024": 0,
+        "accidents_2025": 3,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.7901234567901239,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "Too few events",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.52818329952204,
+          19.72234947645971
+        ]
+      },
+      "properties": {
+        "sno": 40,
+        "site_id": 40,
+        "state": "Maharashtra",
+        "district": "CHHATRAPATI SAMBHAJINAGAR RURAL",
+        "police_station": "PACHOD",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 4,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 2,
+        "fatalities_2024": 2,
+        "fatalities_2025": 0,
+        "fatalities_total": 4,
+        "fatalities_poisson_ci_95": [
+          1.09,
+          10.242
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.3703703703703701,
+        "accidents_2023": 2,
+        "accidents_2024": 2,
+        "accidents_2025": 1,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.7901234567901239,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.99656005986022,
+          21.47075048860493
+        ]
+      },
+      "properties": {
+        "sno": 41,
+        "site_id": 41,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "SHIRPUR TALUKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 4,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 0,
+        "fatalities_2024": 2,
+        "fatalities_2025": 2,
+        "fatalities_total": 4,
+        "fatalities_poisson_ci_95": [
+          1.09,
+          10.242
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.3703703703703701,
+        "accidents_2023": 1,
+        "accidents_2024": 2,
+        "accidents_2025": 2,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.7901234567901239,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.25773292919682,
+          19.857706996086367
+        ]
+      },
+      "properties": {
+        "sno": 42,
+        "site_id": 42,
+        "state": "Maharashtra",
+        "district": "CHHATRAPATI SAMBHAJINAGAR CITY",
+        "police_station": "M.I.D.C WALUNJ",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 3,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 2,
+        "fatalities_2024": 1,
+        "fatalities_2025": 0,
+        "fatalities_total": 3,
+        "fatalities_poisson_ci_95": [
+          0.619,
+          8.767
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.2962962962962964,
+        "accidents_2023": 2,
+        "accidents_2024": 2,
+        "accidents_2025": 1,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.7901234567901239,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Monotonically Decreasing",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.72296718730554,
+          19.31991203654185
+        ]
+      },
+      "properties": {
+        "sno": 43,
+        "site_id": 43,
+        "state": "Maharashtra",
+        "district": "BEED",
+        "police_station": "GEORAI",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 3,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 1,
+        "fatalities_2024": 0,
+        "fatalities_2025": 2,
+        "fatalities_total": 3,
+        "fatalities_poisson_ci_95": [
+          0.619,
+          8.767
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7407407407407409,
+        "accidents_2023": 1,
+        "accidents_2024": 2,
+        "accidents_2025": 2,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.7901234567901239,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Dip in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.04598800176261,
+          18.213477274595483
+        ]
+      },
+      "properties": {
+        "sno": 44,
+        "site_id": 44,
+        "state": "Maharashtra",
+        "district": "DHARASHIV",
+        "police_station": "Anandnagar",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 3,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 0,
+        "fatalities_2024": 1,
+        "fatalities_2025": 2,
+        "fatalities_total": 3,
+        "fatalities_poisson_ci_95": [
+          0.619,
+          8.767
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.2962962962962964,
+        "accidents_2023": 0,
+        "accidents_2024": 1,
+        "accidents_2025": 4,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.049382716049382755,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "Too few events",
+        "descriptive_pattern": "Monotonically Increasing",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.83827270657424,
+          20.764438709028823
+        ]
+      },
+      "properties": {
+        "sno": 45,
+        "site_id": 45,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "DHULE TALUKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 3,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 1,
+        "fatalities_2024": 2,
+        "fatalities_2025": 0,
+        "fatalities_total": 3,
+        "fatalities_poisson_ci_95": [
+          0.619,
+          8.767
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.7407407407407409,
+        "accidents_2023": 1,
+        "accidents_2024": 4,
+        "accidents_2025": 0,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.7901234567901239,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Peaked in 2024",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9572970170373,
+          17.77681554555846
+        ]
+      },
+      "properties": {
+        "sno": 46,
+        "site_id": 46,
+        "state": "Maharashtra",
+        "district": "SOLAPUR RURAL",
+        "police_station": "SOLAPUR TALUKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 2,
+        "total_accidents_3yr": 5,
+        "fatalities_2023": 0,
+        "fatalities_2024": 0,
+        "fatalities_2025": 2,
+        "fatalities_total": 2,
+        "fatalities_poisson_ci_95": [
+          0.242,
+          7.225
+        ],
+        "fatalities_trend_label": "Too few events",
+        "fatalities_p_value": null,
+        "accidents_2023": 0,
+        "accidents_2024": 3,
+        "accidents_2025": 2,
+        "accidents_total": 5,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.4197530864197533,
+        "fatalities_trend_label_variant_b": "Too few events",
+        "accidents_trend_label_variant_b": "No detectable change",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "Too few events",
+        "trend_classification": "Too few events",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.03897783703438,
+          21.51966904653865
+        ]
+      },
+      "properties": {
+        "sno": 47,
+        "site_id": 47,
+        "state": "Maharashtra",
+        "district": "DHULE",
+        "police_station": "SHIRPUR TALUKA",
+        "nh_no": "NH-52",
+        "total_fatalities_3yr": 11,
+        "total_accidents_3yr": 4,
+        "fatalities_2023": 9,
+        "fatalities_2024": 1,
+        "fatalities_2025": 1,
+        "fatalities_total": 11,
+        "fatalities_poisson_ci_95": [
+          5.491,
+          19.682
+        ],
+        "fatalities_trend_label": "No detectable change",
+        "fatalities_p_value": 0.003985390664250602,
+        "accidents_2023": 1,
+        "accidents_2024": 1,
+        "accidents_2025": 2,
+        "accidents_total": 4,
+        "accidents_trend_label": "No detectable change",
+        "accidents_p_value": 0.7654320987654315,
+        "fatalities_trend_label_variant_b": "No detectable change",
+        "accidents_trend_label_variant_b": "Too few events",
+        "descriptive_pattern": "Fluctuating",
+        "persistently_elevated": false,
+        "trend_label": "No detectable change",
+        "trend_classification": "No detectable change",
+        "persistent_high_risk": false,
+        "provisional_status": "PROVISIONAL (Unverified 2025 Exposure Cutoff)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+sl_no,accident_index,raw_corridor_partition,field_name,original_value,normalized_value,action,reason
+99,201300099,NH-9 (Pune-Solapur),Date,74503,2103-12-24,quarantine_exclude,Date year 2103 is outside valid study range (2010-2020)
+590,201500198,NH-9 (Pune-Solapur),Accident_Location_A_Chainage_km, ,,quarantine_exclude,Empty or whitespace chainage string
+2463,1061,NH-2 (Barwa-Adda-Panagarh),Accident_Location_A_Chainage_km,574.1,574.1,quarantine_exclude,Chainage 574.10 km falls outside BAEL NH-2 concession limits (398-522 km)

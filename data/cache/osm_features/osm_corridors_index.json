@@ -1,0 +1,265 @@
+{
+  "corridors": [
+    {
+      "name": "Los Angeles to San Diego (I-5 / US-101)",
+      "bbox": [
+        32.5,
+        -118.5,
+        34.2,
+        -117.0
+      ],
+      "nodes": [
+        {
+          "id": 1001,
+          "lat": 34.0522,
+          "lon": -118.2437,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 1002,
+          "lat": 34.045,
+          "lon": -118.238,
+          "tags": {
+            "highway": "motorway_junction"
+          }
+        },
+        {
+          "id": 1003,
+          "lat": 33.98,
+          "lon": -118.15,
+          "tags": {
+            "highway": "motorway_junction"
+          }
+        },
+        {
+          "id": 1004,
+          "lat": 33.88,
+          "lon": -118.05,
+          "tags": {
+            "highway": "crossing"
+          }
+        },
+        {
+          "id": 1005,
+          "lat": 33.8,
+          "lon": -117.92,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 1006,
+          "lat": 33.68,
+          "lon": -117.78,
+          "tags": {
+            "highway": "motorway_junction"
+          }
+        },
+        {
+          "id": 1007,
+          "lat": 33.55,
+          "lon": -117.65,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 1008,
+          "lat": 33.35,
+          "lon": -117.5,
+          "tags": {
+            "highway": "stop"
+          }
+        },
+        {
+          "id": 1009,
+          "lat": 33.19,
+          "lon": -117.38,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 1010,
+          "lat": 32.95,
+          "lon": -117.25,
+          "tags": {
+            "highway": "crossing"
+          }
+        },
+        {
+          "id": 1011,
+          "lat": 32.85,
+          "lon": -117.22,
+          "tags": {
+            "highway": "motorway_junction"
+          }
+        },
+        {
+          "id": 1012,
+          "lat": 32.7157,
+          "lon": -117.1611,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        }
+      ],
+      "source": "HAND-ENTERED PLACEHOLDER - NOT OpenStreetMap"
+    },
+    {
+      "name": "San Francisco to San Jose (US-101 / I-280)",
+      "bbox": [
+        37.2,
+        -122.6,
+        37.9,
+        -121.7
+      ],
+      "nodes": [
+        {
+          "id": 2001,
+          "lat": 37.7749,
+          "lon": -122.4194,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 2002,
+          "lat": 37.75,
+          "lon": -122.405,
+          "tags": {
+            "highway": "motorway_junction"
+          }
+        },
+        {
+          "id": 2003,
+          "lat": 37.66,
+          "lon": -122.4,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 2004,
+          "lat": 37.6189,
+          "lon": -122.375,
+          "tags": {
+            "highway": "motorway_junction"
+          }
+        },
+        {
+          "id": 2005,
+          "lat": 37.54,
+          "lon": -122.31,
+          "tags": {
+            "highway": "crossing"
+          }
+        },
+        {
+          "id": 2006,
+          "lat": 37.48,
+          "lon": -122.23,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 2007,
+          "lat": 37.4419,
+          "lon": -122.143,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 2008,
+          "lat": 37.3861,
+          "lon": -122.0839,
+          "tags": {
+            "highway": "motorway_junction"
+          }
+        },
+        {
+          "id": 2009,
+          "lat": 37.3382,
+          "lon": -121.8863,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        }
+      ],
+      "source": "HAND-ENTERED PLACEHOLDER - NOT OpenStreetMap"
+    },
+    {
+      "name": "New York to Philadelphia (I-95 / NJ Turnpike)",
+      "bbox": [
+        39.8,
+        -75.4,
+        40.9,
+        -73.8
+      ],
+      "nodes": [
+        {
+          "id": 3001,
+          "lat": 40.7128,
+          "lon": -74.006,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 3002,
+          "lat": 40.65,
+          "lon": -74.15,
+          "tags": {
+            "highway": "motorway_junction"
+          }
+        },
+        {
+          "id": 3003,
+          "lat": 40.52,
+          "lon": -74.28,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 3004,
+          "lat": 40.48,
+          "lon": -74.45,
+          "tags": {
+            "highway": "motorway_junction"
+          }
+        },
+        {
+          "id": 3005,
+          "lat": 40.22,
+          "lon": -74.75,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        },
+        {
+          "id": 3006,
+          "lat": 40.05,
+          "lon": -75.0,
+          "tags": {
+            "highway": "motorway_junction"
+          }
+        },
+        {
+          "id": 3007,
+          "lat": 39.9526,
+          "lon": -75.1652,
+          "tags": {
+            "highway": "traffic_signals"
+          }
+        }
+      ],
+      "source": "HAND-ENTERED PLACEHOLDER - NOT OpenStreetMap"
+    }
+  ],
+  "updated_at": "2026-10-29T17:24:25Z"
+}

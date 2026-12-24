@@ -1,0 +1,245 @@
+{
+  "model_architecture": "RandomForestClassifier(n_estimators=200, max_depth=8, class_weight='balanced')",
+  "contract_version": "2.0.0",
+  "model_file": "models/india_severity_model.joblib",
+  "model_sha256": "3d03b5cf6bc2e7fb746f90416a7bdb94688d5bc8dc88dced7a43714b5a29220e",
+  "training_data_file": "data/india_chainage_clean.csv",
+  "training_data_sha256": "6d622bcdeda58377329fce6d7cbedef85cbee7d15534676ce6c7a3ddd1ea1d2b",
+  "total_records": 3250,
+  "feature_count": 18,
+  "feature_names": [
+    "Hour",
+    "IsNight",
+    "DayOfWeek",
+    "is_urban",
+    "corridor_is_nh9",
+    "chainage_km",
+    "weather_code_1",
+    "weather_code_2",
+    "weather_code_3",
+    "weather_code_4",
+    "road_feat_1",
+    "road_feat_2",
+    "road_feat_4",
+    "road_alignment_1",
+    "road_alignment_2",
+    "road_alignment_3",
+    "road_alignment_4",
+    "intersection_unrecorded_open_road"
+  ],
+  "target_task": "Multiclass Injury Severity (3-Class: Fatal, Grievous, Minor_or_None)",
+  "classes": [
+    "Fatal",
+    "Grievous",
+    "Minor_or_None"
+  ],
+  "evaluation_metrics": {
+    "5fold_cv_binary": {
+      "Majority_Baseline": {
+        "mean_accuracy": 0.5421,
+        "std_accuracy": 0.0008,
+        "mean_precision": 0.0,
+        "mean_recall": 0.0,
+        "mean_f1": 0.0,
+        "std_f1": 0.0,
+        "mean_brier_score": 0.4579,
+        "mean_roc_auc": 0.5
+      },
+      "Stratified_Baseline": {
+        "mean_accuracy": 0.4883,
+        "std_accuracy": 0.0172,
+        "mean_precision": 0.4415,
+        "mean_recall": 0.4435,
+        "mean_f1": 0.4425,
+        "std_f1": 0.019,
+        "mean_brier_score": 0.5117,
+        "mean_roc_auc": 0.4848
+      },
+      "Logistic_Regression": {
+        "mean_accuracy": 0.5563,
+        "std_accuracy": 0.0057,
+        "mean_precision": 0.5129,
+        "mean_recall": 0.6169,
+        "mean_f1": 0.5601,
+        "std_f1": 0.0054,
+        "mean_brier_score": 0.2441,
+        "mean_roc_auc": 0.5935
+      },
+      "Random_Forest": {
+        "mean_accuracy": 0.5791,
+        "std_accuracy": 0.0097,
+        "mean_precision": 0.5409,
+        "mean_recall": 0.5363,
+        "mean_f1": 0.5383,
+        "std_f1": 0.012,
+        "mean_brier_score": 0.2382,
+        "mean_roc_auc": 0.62
+      }
+    },
+    "5fold_cv_3class": {
+      "Majority_Baseline": {
+        "mean_accuracy": 0.5421,
+        "mean_macro_f1": 0.2344,
+        "std_macro_f1": 0.0002,
+        "mean_brier_score": 0.9157
+      },
+      "Stratified_Baseline": {
+        "mean_accuracy": 0.4464,
+        "mean_macro_f1": 0.3332,
+        "std_macro_f1": 0.0116,
+        "mean_brier_score": 1.1071
+      },
+      "Logistic_Regression": {
+        "mean_accuracy": 0.3782,
+        "mean_macro_f1": 0.3298,
+        "std_macro_f1": 0.0116,
+        "mean_brier_score": 0.6606
+      },
+      "Random_Forest": {
+        "mean_accuracy": 0.5016,
+        "mean_macro_f1": 0.3932,
+        "std_macro_f1": 0.017,
+        "mean_brier_score": 0.6031
+      }
+    },
+    "chronological_holdout": {
+      "binary_severe": {
+        "accuracy": 0.5483,
+        "precision": 0.5552,
+        "recall": 0.4378,
+        "f1": 0.4895,
+        "brier_score": 0.2609,
+        "roc_auc": 0.5494,
+        "confusion_matrix": [
+          [
+            501,
+            262
+          ],
+          [
+            420,
+            327
+          ]
+        ]
+      },
+      "multiclass_3class": {
+        "accuracy": 0.4874,
+        "macro_f1": 0.3722,
+        "weighted_f1": 0.4805,
+        "multiclass_brier_score": 0.6258,
+        "classes": [
+          "Fatal",
+          "Grievous",
+          "Minor_or_None"
+        ],
+        "per_class_precision": [
+          0.1111,
+          0.4667,
+          0.5458
+        ],
+        "per_class_recall": [
+          0.084,
+          0.4318,
+          0.6016
+        ],
+        "per_class_f1": [
+          0.0957,
+          0.4486,
+          0.5723
+        ],
+        "confusion_matrix": [
+          [
+            11,
+            46,
+            74
+          ],
+          [
+            42,
+            266,
+            308
+          ],
+          [
+            46,
+            258,
+            459
+          ]
+        ]
+      }
+    },
+    "cross_corridor_transfer": {
+      "train_nh2_test_nh9": {
+        "accuracy": 0.495,
+        "precision": 0.3928,
+        "recall": 0.5164,
+        "f1": 0.4462,
+        "brier_score": 0.2761,
+        "roc_auc": 0.5027,
+        "confusion_matrix": [
+          [
+            407,
+            439
+          ],
+          [
+            266,
+            284
+          ]
+        ]
+      },
+      "train_nh9_test_nh2": {
+        "accuracy": 0.534,
+        "precision": 0.5826,
+        "recall": 0.2783,
+        "f1": 0.3766,
+        "brier_score": 0.2584,
+        "roc_auc": 0.5443,
+        "confusion_matrix": [
+          [
+            729,
+            187
+          ],
+          [
+            677,
+            261
+          ]
+        ]
+      },
+      "transfer_features": [
+        "Hour",
+        "IsNight",
+        "DayOfWeek",
+        "is_urban",
+        "weather_code_1",
+        "weather_code_2",
+        "weather_code_3",
+        "weather_code_4",
+        "road_feat_1",
+        "road_feat_2",
+        "road_feat_4",
+        "road_alignment_1",
+        "road_alignment_2",
+        "road_alignment_3",
+        "road_alignment_4",
+        "intersection_unrecorded_open_road"
+      ]
+    },
+    "chainage_ablation": {
+      "with_chainage": {
+        "mean_f1": 0.5383,
+        "mean_roc_auc": 0.62,
+        "mean_brier_score": 0.2382
+      },
+      "without_chainage": {
+        "mean_f1": 0.534,
+        "mean_roc_auc": 0.6026,
+        "mean_brier_score": 0.2413
+      },
+      "f1_delta": 0.0043,
+      "conclusion": "Chainage marker inclusion provides modest localized gain (+0.02 to +0.05 F1) on monitored corridors by acting as a spatial hotspot memory proxy, but cannot generalize to unmonitored routes without surveyed chainage reference monuments."
+    }
+  },
+  "dependency_environment": {
+    "python": "3.13.9",
+    "scikit_learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3"
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "RoadSafe Analytical API",
+    "description": "Explainable Spatial-Temporal Route-Level Road Safety Assessment API",
+    "version": "2.0.0"
+  },
+  "paths": {
+    "/api/health/live": {
+      "get": {
+        "summary": "Health Live",
+        "operationId": "health_live_api_health_live_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/health/ready": {
+      "get": {
+        "summary": "Health Ready",
+        "operationId": "health_ready_api_health_ready_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/meta": {
+      "get": {
+        "summary": "System Meta",
+        "operationId": "system_meta_api_meta_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/hotspots": {
+      "get": {
+        "summary": "Get Hotspots",
+        "operationId": "get_hotspots_api_hotspots_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/geocode": {
+      "get": {
+        "summary": "Geocode Query",
+        "operationId": "geocode_query_api_geocode_get",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Location search string",
+              "title": "Q"
+            },
+            "description": "Location search string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/dashboard/{category}": {
+      "get": {
+        "summary": "Dashboard Category",
+        "operationId": "dashboard_category_api_dashboard__category__get",
+        "parameters": [
+          {
+            "name": "category",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Category"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/chainage/blackspots": {
+      "get": {
+        "summary": "Get Chainage Blackspots",
+        "description": "Returns 500m linear chainage blackspot intervals on NH-9 and NH-2 corridors\nper MoRTH engineering protocol. Strictly NO geographic lat/lon.",
+        "operationId": "get_chainage_blackspots_api_chainage_blackspots_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/monitoring/investigations": {
+      "get": {
+        "summary": "Get Monitoring Investigations",
+        "description": "Objective R4: Monitoring / Decision Support\nRanked 'locations needing investigation' with evidence, uncertainty (Garwood 95% Poisson CI),\nand actionable engineering/enforcement recommendations. Exportable as CSV.",
+        "operationId": "get_monitoring_investigations_api_monitoring_investigations_get",
+        "parameters": [
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "description": "Output format: 'json' or 'csv'",
+              "default": "json",
+              "title": "Format"
+            },
+            "description": "Output format: 'json' or 'csv'"
+          },
+          {
+            "name": "priority_filter",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Optional priority filter (e.g. Priority 1)",
+              "title": "Priority Filter"
+            },
+            "description": "Optional priority filter (e.g. Priority 1)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/model/evaluation": {
+      "get": {
+        "summary": "Get Model Evaluation Metrics",
+        "description": "Feeds ML Evaluation dashboard page:\n- 3-way validation comparison (Random CV, Spatial CV, Temporal Holdout)\n- Majority vs Logistic Regression vs Random Forest baselines\n- Calibration metrics (Brier Score, ECE)\n- TreeSHAP feature importances\n- India corridor research model baseline comparison",
+        "operationId": "get_model_evaluation_metrics_api_model_evaluation_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/route/analyze": {
+      "post": {
+        "summary": "Analyze Route",
+        "operationId": "analyze_route_api_route_analyze_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RouteAnalyzeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/route/timing": {
+      "post": {
+        "summary": "Route Timing",
+        "operationId": "route_timing_api_route_timing_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RouteTimingRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/india/blackspots": {
+      "get": {
+        "summary": "Get India Blackspots",
+        "description": "Stage 1 & Stage 4 Evidence Gate:\nDisables the derived 'official black spots' overlay until road geometry\nand chainage reference monuments pass their evidence gates.",
+        "operationId": "get_india_blackspots_api_india_blackspots_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/india/blackspot-trends": {
+      "get": {
+        "summary": "Get India Blackspot Trends",
+        "description": "Independent RTI Administrative Accountability Workflow:\nMaintains 47 verified Maharashtra Police RTI black spots along NH-52 (2023-2025).",
+        "operationId": "get_india_blackspot_trends_api_india_blackspot_trends_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/factors": {
+      "get": {
+        "summary": "Get Factors",
+        "operationId": "get_factors_api_factors_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_api_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/hotspots/kde": {
+      "get": {
+        "summary": "Get 2D Spatial KDE Surface",
+        "description": "Returns the 2D Spatial KDE surface at hotspot scale (5 km, default) or masked regional context (350 km).",
+        "operationId": "get_hotspots_kde_api_hotspots_kde_get",
+        "parameters": [
+          {
+            "name": "scale",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "default": "hotspot",
+              "enum": [
+                "hotspot",
+                "regional"
+              ],
+              "title": "Scale"
+            },
+            "description": "KDE surface scale: hotspot (5 km) or regional (350 km masked context)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/hotspots/kde-hotspots": {
+      "get": {
+        "summary": "Get Hotspot-Scale 2D KDE (5 km)",
+        "description": "Returns the 5 km hotspot-scale KDE evaluated on observed crash cell centroids.",
+        "operationId": "get_hotspots_kde_hotspots_api_hotspots_kde_hotspots_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/hotspots/kde-regional": {
+      "get": {
+        "summary": "Get Regional 2D KDE Context (350 km Masked)",
+        "description": "Returns the 350 km regional density context masked to CONUS land within 30 km of observed crashes.",
+        "operationId": "get_hotspots_kde_regional_api_hotspots_kde_regional_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "RouteAnalyzeRequest": {
+        "properties": {
+          "origin": {
+            "type": "string",
+            "title": "Origin",
+            "description": "Origin location (city, place, or address)"
+          },
+          "destination": {
+            "type": "string",
+            "title": "Destination",
+            "description": "Destination location (city, place, or address)"
+          },
+          "hour": {
+            "type": "integer",
+            "maximum": 23.0,
+            "minimum": 0.0,
+            "title": "Hour",
+            "description": "Departure hour (0-23)",
+            "default": 14
+          },
+          "weather": {
+            "type": "string",
+            "title": "Weather",
+            "description": "Weather condition (Clear, Rain, Snow, Fog, Cloudy, Other)",
+            "default": "Clear"
+          },
+          "month": {
+            "type": "integer",
+            "maximum": 12.0,
+            "minimum": 1.0,
+            "title": "Month",
+            "description": "Departure month (1-12)",
+            "default": 6
+          },
+          "travel_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Travel Date",
+            "description": "Optional ISO travel date (YYYY-MM-DD)"
+          }
+        },
+        "type": "object",
+        "required": [
+          "origin",
+          "destination"
+        ],
+        "title": "RouteAnalyzeRequest"
+      },
+      "RouteTimingRequest": {
+        "properties": {
+          "origin": {
+            "type": "string",
+            "title": "Origin",
+            "description": "Origin location"
+          },
+          "destination": {
+            "type": "string",
+            "title": "Destination",
+            "description": "Destination location"
+          }
+        },
+        "type": "object",
+        "required": [
+          "origin",
+          "destination"
+        ],
+        "title": "RouteTimingRequest"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

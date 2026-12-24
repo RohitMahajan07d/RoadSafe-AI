@@ -1,0 +1,71 @@
+{
+  "source": "HAND-ENTERED PLACEHOLDER - NOT OpenStreetMap",
+  "corridor_name": "New York to Philadelphia (I-95 / NJ Turnpike)",
+  "provenance_url": "https://overpass-api.de",
+  "cached_at": "2026-10-29T17:24:25Z",
+  "bbox": [
+    39.8,
+    -75.4,
+    40.9,
+    -73.8
+  ],
+  "elements_count": 7,
+  "elements": [
+    {
+      "id": 3001,
+      "lat": 40.7128,
+      "lon": -74.006,
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    },
+    {
+      "id": 3002,
+      "lat": 40.65,
+      "lon": -74.15,
+      "tags": {
+        "highway": "motorway_junction"
+      }
+    },
+    {
+      "id": 3003,
+      "lat": 40.52,
+      "lon": -74.28,
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    },
+    {
+      "id": 3004,
+      "lat": 40.48,
+      "lon": -74.45,
+      "tags": {
+        "highway": "motorway_junction"
+      }
+    },
+    {
+      "id": 3005,
+      "lat": 40.22,
+      "lon": -74.75,
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    },
+    {
+      "id": 3006,
+      "lat": 40.05,
+      "lon": -75.0,
+      "tags": {
+        "highway": "motorway_junction"
+      }
+    },
+    {
+      "id": 3007,
+      "lat": 39.9526,
+      "lon": -75.1652,
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    }
+  ]
+}

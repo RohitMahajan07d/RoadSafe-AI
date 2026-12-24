@@ -1,0 +1,282 @@
+{
+  "model_features": [
+    {
+      "feature": "Start_Lat",
+      "type": "float",
+      "source": "US Accidents Dataset",
+      "description": "Geographic coordinates \u2014 top SHAP predictors",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Start_Lng",
+      "type": "float",
+      "source": "US Accidents Dataset",
+      "description": "Geographic coordinates \u2014 top SHAP predictors",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Hour",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Hour of day (0-23) \u2014 second most important predictor",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "DayOfWeek",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Day of week (1=Monday to 7=Sunday)",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Month",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Month of year (1-12)",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "IsNight",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Binary: 1 if hour in 20:00-05:59, else 0",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "IsWeekend",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Binary: 1 if Saturday or Sunday",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Bump",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Junction",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Traffic_Signal",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Crossing",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Give_Way",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "No_Exit",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Railway",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Roundabout",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Station",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Stop",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Turning_Loop",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "Road infrastructure boolean features",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "TimePeriod_Afternoon",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded time period (Morning/Afternoon/Evening/Night)",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "TimePeriod_Evening",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded time period (Morning/Afternoon/Evening/Night)",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "TimePeriod_Morning",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded time period (Morning/Afternoon/Evening/Night)",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "TimePeriod_Night",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded time period (Morning/Afternoon/Evening/Night)",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Weather_Norm_Clear",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded normalized weather category",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Weather_Norm_Cloudy",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded normalized weather category",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Weather_Norm_Fog",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded normalized weather category",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Weather_Norm_Other",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded normalized weather category",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Weather_Norm_Rain",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded normalized weather category",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Weather_Norm_Snow",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded normalized weather category",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Temp_Bin_Cold",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded temperature bin",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Temp_Bin_Cool",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded temperature bin",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Temp_Bin_Hot",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded temperature bin",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    },
+    {
+      "feature": "Temp_Bin_Warm",
+      "type": "int",
+      "source": "US Accidents Dataset",
+      "description": "One-hot encoded temperature bin",
+      "status": "INCLUDED IN MODEL",
+      "rationale": "Primary predictor"
+    }
+  ],
+  "excluded_features": [
+    {
+      "feature": "Humidity(%)",
+      "reason": "Excluded in Phase 2 cleaning \u2014 not available at prediction time or replaced by engineered feature"
+    },
+    {
+      "feature": "Visibility(mi)",
+      "reason": "Excluded in Phase 2 cleaning \u2014 not available at prediction time or replaced by engineered feature"
+    },
+    {
+      "feature": "Wind_Speed(mph)",
+      "reason": "Excluded in Phase 2 cleaning \u2014 not available at prediction time or replaced by engineered feature"
+    },
+    {
+      "feature": "Sunrise_Sunset",
+      "reason": "Excluded in Phase 2 cleaning \u2014 not available at prediction time or replaced by engineered feature"
+    },
+    {
+      "feature": "State",
+      "reason": "Excluded in Phase 2 cleaning \u2014 not available at prediction time or replaced by engineered feature"
+    }
+  ]
+}
