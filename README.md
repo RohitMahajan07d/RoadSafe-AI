@@ -131,3 +131,22 @@ npx playwright test tests/responsive.spec.ts
 - [`DATA_CARD.md`](DATA_CARD.md) — Multi-dataset provenance, collection lineage, and boundary constraints.
 - [`data/rejected/README.md`](data/rejected/README.md) — Quarantine ledger for rejected synthetic and corrupted datasets.
 - [`CONTRACT.sha256`](CONTRACT.sha256) — Cryptographic seal for API Contract 2.0.
+- 
+## My Contribution – Deployment & Release Engineering
+
+RoadSafe was developed collaboratively. My primary contribution focused on deployment, configuration, and release engineering.
+
+**Responsibilities:**
+- Published and maintained the project repository on GitHub.
+- Prepared and verified the React + Vite frontend production build.
+- Deployed the frontend application using Vercel.
+- Configured Docker-based deployment for the FastAPI backend.
+- Deployed the backend API on Render.
+- Verified the deployed backend using its API health endpoint.
+
+**Deployment Links:**
+- Frontend: https://road-safe-ai-psi.vercel.app
+- Backend API: https://roadsafe-backend-620b.onrender.com
+- API Health Check: https://roadsafe-backend-620b.onrender.com/api/health
+
+**Note:** The backend is deployed and its health endpoint is accessible. Some machine-learning prediction features are not currently active because their required model artifacts are not loaded.
